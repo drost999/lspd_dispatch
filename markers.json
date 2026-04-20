@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Mission Row Police Department",
+    "description": "Quartier Général du LSPD.",
+    "category": "police",
+    "x": 425.1,
+    "y": -979.5,
+    "blipFile": "60.png",
+    "colorId": 3
+  },
+  {
+    "id": 2,
+    "name": "Sandy Shores Sheriff Station",
+    "description": "Bureau principal du BCSO.",
+    "category": "police",
+    "x": 1851.6,
+    "y": 3689.5,
+    "blipFile": "60.png",
+    "colorId": 46
+  },
+  {
+    "id": 3,
+    "name": "Supérette Davis 24/7",
+    "description": "Zone à risque de braquage.",
+    "category": "shops",
+    "x": -48.2,
+    "y": -1757.8,
+    "blipFile": "52.png",
+    "colorId": 0
+  }
+]

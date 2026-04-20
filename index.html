@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-width=1.0">
+    <title>LSPD Dispatch & Intelligence Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui-container">
+        <aside id="sidebar">
+            <div class="header">
+                <h1>DISPATCH MAP</h1>
+                <span class="badge">SECURE CONNECTION</span>
+            </div>
+            
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Rechercher une unité, un lieu...">
+            </div>
+
+            <div class="tabs">
+                <button class="tab-btn active" data-target="filters">Filtres</button>
+                <button class="tab-btn" data-target="tools">Outils</button>
+            </div>
+
+            <div id="filters" class="tab-content active">
+                <h3>Unités & Lieux</h3>
+                <label><input type="checkbox" id="layer-police" checked> Commissariats</label>
+                <label><input type="checkbox" id="layer-shops" checked> Commerces</label>
+                <label><input type="checkbox" id="layer-zones" checked> Zones de Juridiction</label>
+            </div>
+
+            <div id="tools" class="tab-content">
+                <h3>Mode Création</h3>
+                <button id="toggle-creation" class="btn-action">Activer le tracking GPS</button>
+                <div class="coords-display">
+                    <p><strong>X:</strong> <span id="coord-x">0.00</span></p>
+                    <p><strong>Y:</strong> <span id="coord-y">0.00</span></p>
+                </div>
+            </div>
+        </aside>
+
+        <main id="map"></main>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
